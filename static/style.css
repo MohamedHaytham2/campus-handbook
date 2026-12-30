@@ -1,0 +1,53 @@
+@font-face{font-family:'CampusSans';font-weight:400;src:url('/static/Almarai-Regular.ttf') format('truetype')}
+@font-face{font-family:'CampusSans';font-weight:700;src:url('/static/Almarai-Bold.ttf') format('truetype')}
+:root{--ink:#0C2626;--ink2:#5A7370;--paper:#F2F5F2;--card:#FFFFFF;--line:rgba(12,38,38,.12);
+  --teal:#0F766E;--mint:#DFF3EE;--sand:#EFE7D6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'CampusSans',system-ui,sans-serif;background:var(--paper);color:var(--ink);
+  padding:26px clamp(18px,3vw,48px) 46px;line-height:1.55}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.mark{display:flex;align-items:center;gap:12px}
+.mark .dot{width:11px;height:11px;border-radius:3px;background:var(--teal);transform:rotate(45deg)}
+.mark strong{font-size:21px}
+.mark .sub{font-size:12.5px;color:var(--ink2)}
+.lang{display:flex;gap:2px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;font:inherit;font-size:12.5px;color:var(--ink2);padding:7px 15px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--ink);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:clamp(22px,3vw,44px);margin-top:36px;align-items:start}
+h1{font-size:clamp(26px,2.9vw,38px);line-height:1.16;letter-spacing:-.02em;max-width:18ch}
+form{display:flex;gap:10px;margin-top:24px}
+#q{flex:1;font:inherit;font-size:15px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+#q:focus{outline:2px solid rgba(15,118,110,.35);outline-offset:1px}
+form button{font:inherit;font-size:14px;font-weight:700;padding:0 22px;border:0;border-radius:12px;background:var(--teal);color:#fff;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips button{font:inherit;font-size:12.5px;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
+.chips button:hover{border-color:var(--teal);color:var(--teal)}
+.answer{margin-top:28px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px}
+.cap{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);font-weight:700}
+.answer h2{font-size:22px;margin-top:8px;letter-spacing:-.01em}
+.answer p{margin-top:10px;font-size:15px;color:#1F3A38}
+.conf{margin-top:14px;font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.also{margin-top:18px}
+.also ul{list-style:none;margin-top:10px;display:grid;gap:8px}
+.also li{font-size:13.5px;display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:8px}
+.also li b{color:var(--ink2);font-weight:400;font-variant-numeric:tabular-nums}
+.none{margin-top:28px;background:#FFF;border:1px dashed rgba(12,38,38,.25);border-radius:18px;padding:24px 26px}
+.none h2{font-size:18px}
+.none p{margin-top:8px;font-size:13.5px;color:var(--ink2)}
+.rail{position:sticky;top:22px;display:grid;gap:16px}
+.panel{background:var(--ink);color:#F2F5F2;border-radius:20px;padding:24px}
+.panel .cap{color:rgba(242,245,242,.6)}
+.big{display:flex;align-items:baseline;gap:3px;margin-top:6px}
+.big span{font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.big i{font-style:normal;font-size:22px;color:rgba(242,245,242,.55)}
+.panel .sub{margin-top:8px;font-size:12.5px;color:rgba(242,245,242,.66)}
+.split{display:flex;gap:18px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(242,245,242,.16)}
+.split b{display:block;font-size:15px}
+.split span{display:block;font-size:11px;color:rgba(242,245,242,.58);margin-top:2px;max-width:16ch}
+.fine{margin-top:16px;font-size:11.5px;color:rgba(242,245,242,.5);line-height:1.45}
+.topics{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.topics ul{list-style:none;margin-top:10px;display:flex;flex-wrap:wrap;gap:7px}
+.topics li{font-size:11.5px;color:var(--ink2);background:var(--mint);border-radius:999px;padding:4px 9px}
+[dir=rtl] body{line-height:1.75}
+[dir=rtl] .cap{letter-spacing:0}
+@media(max-width:900px){main{grid-template-columns:1fr}.rail{position:static;order:-1}}

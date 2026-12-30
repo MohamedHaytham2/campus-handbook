@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus — ask the handbook</title>
+<link rel="stylesheet" href="/static/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="mark"><span class="dot"></span><strong>Campus</strong><span class="sub" data-i="tagline">ask the handbook in your own words</span></div>
+  <div class="lang"><button id="en" class="on">English</button><button id="ar">العربية</button></div>
+</header>
+
+<main>
+  <section class="ask">
+    <h1 data-i="h1">Ask it like you'd ask a person.</h1>
+    <form id="form">
+      <input id="q" type="text" autocomplete="off" data-i-ph="ph" placeholder="what is the fine for an overdue book?">
+      <button type="submit" data-i="go">Ask</button>
+    </form>
+    <div class="chips" id="chips"></div>
+
+    <div class="answer" id="answer" hidden>
+      <p class="cap" data-i="answer">The handbook says</p>
+      <h2 id="title">—</h2>
+      <p id="text"></p>
+      <p class="conf" id="conf"></p>
+    </div>
+
+    <div class="also" id="also" hidden>
+      <p class="cap" data-i="also">Also close</p>
+      <ul id="alist"></ul>
+    </div>
+
+    <div class="none" id="none" hidden>
+      <h2 data-i="nothing">Nothing in the handbook matches that.</h2>
+      <p data-i="nothing2">It only knows the 37 entries listed on the right. It would rather say nothing than guess.</p>
+    </div>
+  </section>
+
+  <aside class="rail">
+    <div class="panel">
+      <p class="cap" data-i="numbers">What it scores</p>
+      <div class="big"><span id="top1">87.5</span><i>%</i></div>
+      <p class="sub" data-i="top1s">of 40 hand-written questions land on the right entry first try</p>
+      <div class="split">
+        <div><b id="top3">92.5%</b><span data-i="top3s">right entry in the top three</span></div>
+        <div><b id="entries">37</b><span data-i="entries">entries in the handbook</span></div>
+      </div>
+      <p class="fine" data-i="fine">Plain keyword ranking, no model download and no API. Every miss is a vocabulary gap, not a ranking one.</p>
+    </div>
+    <div class="topics">
+      <p class="cap" data-i="knows">What it knows</p>
+      <ul id="titles"></ul>
+    </div>
+  </aside>
+</main>
+<script src="/static/app.js?v=1"></script>
+</body>
+</html>
