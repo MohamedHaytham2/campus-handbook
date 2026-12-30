@@ -1,0 +1,412 @@
+[
+ {
+  "id": "reg",
+  "title": "Registering for a course",
+  "text": "Registration opens two weeks before the term on the student portal. You need 12 credit hours to be full time and 18 is the ceiling without an adviser's approval.",
+  "tags": [
+   "register",
+   "registration",
+   "enrol",
+   "enroll",
+   "credits",
+   "courses"
+  ]
+ },
+ {
+  "id": "adddrop",
+  "title": "Add and drop deadlines",
+  "text": "You can add a course in the first week. Dropping without a W is possible until the end of week four. After that a drop shows a W on the transcript.",
+  "tags": [
+   "drop",
+   "add",
+   "deadline",
+   "withdraw",
+   "W"
+  ]
+ },
+ {
+  "id": "late",
+  "title": "Late registration",
+  "text": "Late registration runs in week two only, with a 200 EGP fee, and needs the instructor's signature on the add form.",
+  "tags": [
+   "late",
+   "fee",
+   "signature"
+  ]
+ },
+ {
+  "id": "attend",
+  "title": "Attendance rule",
+  "text": "A student missing more than 25% of sessions is barred from the final exam unless the absence is excused by the faculty office.",
+  "tags": [
+   "attendance",
+   "absence",
+   "barred",
+   "25%"
+  ]
+ },
+ {
+  "id": "grades",
+  "title": "How grades are weighted",
+  "text": "Most courses split 30% coursework, 20% midterm and 50% final. The syllabus of each course states any difference.",
+  "tags": [
+   "grades",
+   "marks",
+   "weight",
+   "final",
+   "midterm"
+  ]
+ },
+ {
+  "id": "appeal",
+  "title": "Grade appeal",
+  "text": "A grade appeal must be filed within 15 days of the result being published, through the faculty's student affairs office.",
+  "tags": [
+   "appeal",
+   "grade",
+   "15 days",
+   "dispute"
+  ]
+ },
+ {
+  "id": "gpa",
+  "title": "GPA calculation",
+  "text": "GPA is credit-weighted: an A is 4.0, B 3.0, C 2.0, D 1.0 and F 0. A course you repeat replaces the old grade in the GPA but both stay on the transcript.",
+  "tags": [
+   "gpa",
+   "average",
+   "repeat"
+  ]
+ },
+ {
+  "id": "probation",
+  "title": "Academic probation",
+  "text": "A GPA below 2.0 for two consecutive terms puts a student on probation, with a 12 credit hour ceiling until it recovers.",
+  "tags": [
+   "probation",
+   "gpa",
+   "warning"
+  ]
+ },
+ {
+  "id": "libhours",
+  "title": "Library hours",
+  "text": "The library is open 8am to 11pm on weekdays, 10am to 6pm on Friday, and closed on public holidays. The 24-hour reading room needs a student card.",
+  "tags": [
+   "library",
+   "hours",
+   "reading room",
+   "open"
+  ]
+ },
+ {
+  "id": "libloan",
+  "title": "Borrowing books",
+  "text": "Undergraduates can borrow five books for 14 days, renewable twice online unless another student has reserved the title.",
+  "tags": [
+   "borrow",
+   "books",
+   "loan",
+   "renew"
+  ]
+ },
+ {
+  "id": "libfine",
+  "title": "Library fines",
+  "text": "An overdue book costs 5 EGP per day per book, capped at the price of the book.",
+  "tags": [
+   "fine",
+   "overdue",
+   "penalty"
+  ]
+ },
+ {
+  "id": "lab",
+  "title": "Lab access",
+  "text": "Engineering labs open with your student card from 8am to 8pm. After 8pm you need a supervisor's written approval logged at the security desk.",
+  "tags": [
+   "lab",
+   "access",
+   "security",
+   "after hours"
+  ]
+ },
+ {
+  "id": "wifi",
+  "title": "Campus Wi-Fi",
+  "text": "Connect to CAMPUS-SECURE with your student number and portal password. Guests use CAMPUS-GUEST with a code from the reception desk.",
+  "tags": [
+   "wifi",
+   "internet",
+   "network",
+   "password"
+  ]
+ },
+ {
+  "id": "print",
+  "title": "Printing and copying",
+  "text": "Printing costs 1 EGP a page black and white and 3 EGP colour, charged to your student card at any of the six print points.",
+  "tags": [
+   "print",
+   "copy",
+   "scan",
+   "card"
+  ]
+ },
+ {
+  "id": "id",
+  "title": "Student ID card",
+  "text": "A replacement card costs 100 EGP at the student affairs office and takes two working days. Lost cards must be reported the same day.",
+  "tags": [
+   "id",
+   "card",
+   "lost",
+   "replacement"
+  ]
+ },
+ {
+  "id": "exam",
+  "title": "Exam rules",
+  "text": "Bring your student card. No phones in the hall, even switched off. Arrive 15 minutes early; nobody is admitted after the first 30 minutes.",
+  "tags": [
+   "exam",
+   "rules",
+   "phone",
+   "late"
+  ]
+ },
+ {
+  "id": "makeup",
+  "title": "Make-up exams",
+  "text": "A make-up exam needs a medical certificate filed within three days of the missed exam, and is held once at the end of term.",
+  "tags": [
+   "makeup",
+   "medical",
+   "missed",
+   "certificate"
+  ]
+ },
+ {
+  "id": "cheat",
+  "title": "Academic integrity",
+  "text": "Plagiarism or cheating in an exam leads to a zero on that assessment and a report to the faculty committee, which can escalate to suspension.",
+  "tags": [
+   "cheating",
+   "plagiarism",
+   "integrity",
+   "suspension"
+  ]
+ },
+ {
+  "id": "fee",
+  "title": "Tuition payment",
+  "text": "Tuition is due two weeks before the term starts. Instalments are possible in three parts with a 5% surcharge, arranged at the finance office.",
+  "tags": [
+   "tuition",
+   "fees",
+   "payment",
+   "instalment",
+   "installment"
+  ]
+ },
+ {
+  "id": "scholar",
+  "title": "Scholarships",
+  "text": "Merit scholarships cover 25% to 100% of tuition and are reviewed each term. Applications open in June and December.",
+  "tags": [
+   "scholarship",
+   "merit",
+   "discount",
+   "financial"
+  ]
+ },
+ {
+  "id": "advisor",
+  "title": "Finding your adviser",
+  "text": "Each student is assigned an academic adviser in the first week. The assignment shows on the portal under My Adviser, and office hours are listed there.",
+  "tags": [
+   "adviser",
+   "advisor",
+   "mentor",
+   "office hours"
+  ]
+ },
+ {
+  "id": "counselling",
+  "title": "Counselling service",
+  "text": "Free confidential counselling is available in building C, room 12, Sunday to Thursday 9am to 3pm, by appointment through the portal.",
+  "tags": [
+   "counselling",
+   "counseling",
+   "mental health",
+   "support"
+  ]
+ },
+ {
+  "id": "career",
+  "title": "Career office",
+  "text": "The career office reviews CVs, runs mock interviews and posts internships. Drop-in hours are Tuesday and Wednesday 11am to 1pm in building D.",
+  "tags": [
+   "career",
+   "cv",
+   "internship",
+   "interview",
+   "job"
+  ]
+ },
+ {
+  "id": "transcript",
+  "title": "Official transcript",
+  "text": "An official transcript costs 150 EGP and is issued within three working days. A sealed copy for another university needs a written request.",
+  "tags": [
+   "transcript",
+   "document",
+   "sealed",
+   "request"
+  ]
+ },
+ {
+  "id": "leave",
+  "title": "Leave of absence",
+  "text": "A leave of absence can be requested for one term or a year, needs a reason and the dean's approval, and freezes your registration.",
+  "tags": [
+   "leave",
+   "pause",
+   "absence",
+   "dean"
+  ]
+ },
+ {
+  "id": "parking",
+  "title": "Parking on campus",
+  "text": "Student parking needs a sticker from security, costs 300 EGP a term, and is only in the north lot. Motorbikes park free behind building A.",
+  "tags": [
+   "parking",
+   "car",
+   "motorbike",
+   "sticker"
+  ]
+ },
+ {
+  "id": "clinic",
+  "title": "Campus clinic",
+  "text": "The clinic in building B treats minor injuries and gives first aid free. A doctor is on site Sunday to Thursday 9am to 5pm.",
+  "tags": [
+   "clinic",
+   "doctor",
+   "first aid",
+   "sick"
+  ]
+ },
+ {
+  "id": "sport",
+  "title": "Sports facilities",
+  "text": "The gym and the pool are free with a student card. The pool is open 7am to 9am and 4pm to 8pm, closed on Friday mornings.",
+  "tags": [
+   "gym",
+   "pool",
+   "sport",
+   "fitness"
+  ]
+ },
+ {
+  "id": "club",
+  "title": "Student clubs",
+  "text": "There are 34 registered clubs, from robotics to debate. Joining is free in the first month, then 50 EGP a term. The list is on the portal.",
+  "tags": [
+   "club",
+   "society",
+   "activity",
+   "robotics"
+  ]
+ },
+ {
+  "id": "room",
+  "title": "Booking a study room",
+  "text": "Group study rooms in the library can be booked for two hours a day through the portal. No-shows lose booking rights for a week.",
+  "tags": [
+   "room",
+   "booking",
+   "study",
+   "group"
+  ]
+ },
+ {
+  "id": "it",
+  "title": "IT help desk",
+  "text": "The IT desk in building A, ground floor, resets portal passwords and fixes account problems, Sunday to Thursday 8am to 4pm.",
+  "tags": [
+   "it",
+   "password",
+   "account",
+   "help",
+   "reset"
+  ]
+ },
+ {
+  "id": "email",
+  "title": "Student email",
+  "text": "Every student gets a university email on the portal. Official notices go there, so forwarding it elsewhere is at your own risk.",
+  "tags": [
+   "email",
+   "account",
+   "notices"
+  ]
+ },
+ {
+  "id": "holiday",
+  "title": "Academic calendar",
+  "text": "The academic year has two 16-week terms. The mid-term break is one week in week eight, and the summer term is optional.",
+  "tags": [
+   "calendar",
+   "term",
+   "holiday",
+   "break",
+   "semester"
+  ]
+ },
+ {
+  "id": "graduation",
+  "title": "Graduation requirements",
+  "text": "Graduation needs 132 credit hours, a GPA of at least 2.0, and a completed graduation project. Applications open at the start of the final term.",
+  "tags": [
+   "graduation",
+   "graduate",
+   "requirements",
+   "project",
+   "132"
+  ]
+ },
+ {
+  "id": "transfer",
+  "title": "Transferring credits",
+  "text": "Credits from another university transfer only with a sealed transcript and the department head's approval, and at most 30% of the degree.",
+  "tags": [
+   "transfer",
+   "credits",
+   "another university"
+  ]
+ },
+ {
+  "id": "internship",
+  "title": "Summer internship credit",
+  "text": "A summer internship can count for three credit hours if it runs eight weeks, is approved beforehand, and ends with a report from the employer.",
+  "tags": [
+   "internship",
+   "summer",
+   "credit",
+   "employer"
+  ]
+ },
+ {
+  "id": "attendance2",
+  "title": "Excused absence",
+  "text": "An excused absence needs a document from a doctor, the sports office or the faculty, filed within a week of returning.",
+  "tags": [
+   "excused",
+   "absence",
+   "document",
+   "sick note"
+  ]
+ }
+]

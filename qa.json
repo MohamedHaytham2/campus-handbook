@@ -1,0 +1,162 @@
+[
+ {
+  "q": "How do I register for a course?",
+  "answer": "reg"
+ },
+ {
+  "q": "When does registration open?",
+  "answer": "reg"
+ },
+ {
+  "q": "What is the deadline to drop a class?",
+  "answer": "adddrop"
+ },
+ {
+  "q": "Can I still add a course in week two?",
+  "answer": "late"
+ },
+ {
+  "q": "How many absences before I am barred from the final?",
+  "answer": "attend"
+ },
+ {
+  "q": "How are grades weighted?",
+  "answer": "grades"
+ },
+ {
+  "q": "How long do I have to appeal a grade?",
+  "answer": "appeal"
+ },
+ {
+  "q": "How is the GPA calculated?",
+  "answer": "gpa"
+ },
+ {
+  "q": "What happens if my GPA drops below 2?",
+  "answer": "probation"
+ },
+ {
+  "q": "When does the library close?",
+  "answer": "libhours"
+ },
+ {
+  "q": "How many books can I borrow?",
+  "answer": "libloan"
+ },
+ {
+  "q": "What is the fine for an overdue book?",
+  "answer": "libfine"
+ },
+ {
+  "q": "Can I get into the lab after 8pm?",
+  "answer": "lab"
+ },
+ {
+  "q": "How do I connect to the campus wifi?",
+  "answer": "wifi"
+ },
+ {
+  "q": "How much does printing cost?",
+  "answer": "print"
+ },
+ {
+  "q": "I lost my student card, what now?",
+  "answer": "id"
+ },
+ {
+  "q": "Can I bring my phone into the exam hall?",
+  "answer": "exam"
+ },
+ {
+  "q": "I missed an exam because I was ill, what do I do?",
+  "answer": "makeup"
+ },
+ {
+  "q": "What happens if I plagiarise?",
+  "answer": "cheat"
+ },
+ {
+  "q": "When is tuition due?",
+  "answer": "fee"
+ },
+ {
+  "q": "How do I apply for a scholarship?",
+  "answer": "scholar"
+ },
+ {
+  "q": "Who is my academic adviser?",
+  "answer": "advisor"
+ },
+ {
+  "q": "Is there someone I can talk to about stress?",
+  "answer": "counselling"
+ },
+ {
+  "q": "Where can I get my CV checked?",
+  "answer": "career"
+ },
+ {
+  "q": "How much is an official transcript?",
+  "answer": "transcript"
+ },
+ {
+  "q": "Can I take a term off?",
+  "answer": "leave"
+ },
+ {
+  "q": "How do I get a parking sticker?",
+  "answer": "parking"
+ },
+ {
+  "q": "Is there a doctor on campus?",
+  "answer": "clinic"
+ },
+ {
+  "q": "When is the pool open?",
+  "answer": "sport"
+ },
+ {
+  "q": "How do I join a club?",
+  "answer": "club"
+ },
+ {
+  "q": "How do I book a group study room?",
+  "answer": "room"
+ },
+ {
+  "q": "I forgot my portal password",
+  "answer": "it"
+ },
+ {
+  "q": "Do I get a university email?",
+  "answer": "email"
+ },
+ {
+  "q": "When is the mid-term break?",
+  "answer": "holiday"
+ },
+ {
+  "q": "How many credits do I need to graduate?",
+  "answer": "graduation"
+ },
+ {
+  "q": "Can I transfer credits from another university?",
+  "answer": "transfer"
+ },
+ {
+  "q": "Can an internship count for credit?",
+  "answer": "internship"
+ },
+ {
+  "q": "How do I get an absence excused?",
+  "answer": "attendance2"
+ },
+ {
+  "q": "What is the maximum credits per term?",
+  "answer": "reg"
+ },
+ {
+  "q": "Where is the counselling office?",
+  "answer": "counselling"
+ }
+]
